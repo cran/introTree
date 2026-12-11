@@ -1,0 +1,11 @@
+99af72477876e9f1d4d61af8c1f349a7 *DESCRIPTION
+b8740e3b56fdc20b2f9e60378448cd3f *NAMESPACE
+f3554f57b77befa67902a3b19a8cd9f3 *NEWS.md
+d553a7908a438b842ffd4ddfe7aa2020 *R/DStatFilter.R
+28bc9055906a665c59f5001a2ef71b48 *README.md
+4d2c05bb229bd1bd564ce489fcd24b84 *inst/CITATION
+7379a0c0a0dec4da23ccdce8a8aa43db *inst/extdata/example_dstats.txt
+f784bc79254f06bb1e4c4607d16847a8 *inst/extdata/example_tree.treefile
+6757adb0c9df042b3069f86cfed2ea72 *man/DStatFilter.Rd
+199f13f3e49d5c2190980747eafba705 *tests/testthat.R
+c0ecf8c33ea50b6dc9cb09c5704a3db8 *tests/testthat/tests.R
